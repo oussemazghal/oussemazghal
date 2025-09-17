@@ -1,16 +1,18 @@
-## Hi there 👋
+# 👋 Hi, I'm Oussema Zghal
 
-<!--
-**oussemazghal/oussemazghal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Engineering Student | Exploring Data, Coding & Projects**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌟 About Me
+Curious and motivated student passionate about data, programming, and real-world applications.  
+
+---
+
+## 💻 Skills
+Python | Java | SQL | C++ | HTML/CSS/JavaScript | Hadoop | Talend | Power BI | Linux  
+
+---
+
+## 🚀 Projects
+Check my pinned repositories for highlights of my work.  
